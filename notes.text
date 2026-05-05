@@ -1,0 +1,12 @@
+steps to building a application and techo or package  used here
+1.
+
+
+
+
+Key Takeaways 👍Fetching Data With React Router "Loaders": Pizza Menu
+React Router's loader functions enable data fetching to occur in parallel with route rendering, improving performance.
+Loader functions are typically placed in the same file as the page they provide data for, following common conventions.
+Data fetching logic is best abstracted into a service layer for reusability and centralization.
+The useLoaderData hook allows components to access data loaded by their route's loader function.
+This approach avoids data loading waterfalls and tightly couples page data with URLs, streamlining React Router applications.

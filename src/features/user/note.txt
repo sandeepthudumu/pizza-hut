@@ -1,0 +1,10 @@
+create a slice with redux toolkit 
+1.create a slice of our  global UI state called "user"  and initialstate containing username
+property.
+2.defined a reducer funtion with updateName  that updates the username
+
+configure with redux store
+
+after the initiating the global object .another file is created 
+ called "store" is configured with userslice,
+ -then provide it to app.js  lije <provide store={store}>
